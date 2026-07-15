@@ -1,9 +1,3 @@
-//
-//  JPApexApp.swift
-//  JPApex
-//
-//  Created by Tatiana Dmitrieva on 08/07/2026.
-//
 
 import SwiftUI
 
